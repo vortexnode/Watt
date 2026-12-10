@@ -32,8 +32,8 @@ configure<ApplicationExtension> {
         applicationId = "com.vortexnode.chargingpower"
         minSdk = 28
         targetSdk = 36
-        versionCode = 56
-        versionName = "1.0.16"
+        versionCode = 57
+        versionName = "1.0.17"
     }
 
     androidResources {
